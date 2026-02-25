@@ -8,694 +8,694 @@
     },
     {
         "name": "Cliente_2",
-        "idade": 44,
-        "quantidadeCompras": 14,
+        "age": 44,
+        "quantityPurchases": 14,
         "totalValue": 17553,
         "premium": 1
     },
     {
         "name": "Cliente_3",
-        "idade": 24,
-        "quantidadeCompras": 21,
+        "age": 24,
+        "quantityPurchases": 21,
         "totalValue": 1030,
         "premium": 1
     },
     {
         "name": "Cliente_4",
-        "idade": 57,
-        "quantidadeCompras": 28,
+        "age": 57,
+        "quantityPurchases": 28,
         "totalValue": 8838,
         "premium": 1
     },
     {
         "name": "Cliente_5",
-        "idade": 68,
-        "quantidadeCompras": 35,
+        "age": 68,
+        "quantityPurchases": 35,
         "totalValue": 13905,
         "premium": 1
     },
     {
         "name": "Cliente_6",
-        "idade": 25,
-        "quantidadeCompras": 42,
+        "age": 25,
+        "quantityPurchases": 42,
         "totalValue": 19572,
         "premium": 1
     },
     {
         "name": "Cliente_7",
-        "idade": 36,
-        "quantidadeCompras": 49,
+        "age": 36,
+        "quantityPurchases": 49,
         "totalValue": 514,
         "premium": 1
     },
     {
         "name": "Cliente_8",
-        "idade": 47,
-        "quantidadeCompras": 56,
+        "age": 47,
+        "quantityPurchases": 56,
         "totalValue": 5791,
         "premium": 1
     },
     {
         "name": "Cliente_9",
-        "idade": 58,
-        "quantidadeCompras": 3,
+        "age": 58,
+        "quantityPurchases": 3,
         "totalValue": 10508,
         "premium": 1
     },
     {
         "name": "Cliente_10",
-        "idade": 69,
-        "quantidadeCompras": 10,
+        "age": 69,
+        "quantityPurchases": 10,
         "totalValue": 15225,
         "premium": 1
     },
     {
         "name": "Cliente_11",
-        "idade": 30,
-        "quantidadeCompras": 17,
+        "age": 30,
+        "quantityPurchases": 17,
         "totalValue": 19842,
         "premium": 1
     },
     {
         "name": "Cliente_12",
-        "idade": 43,
-        "quantidadeCompras": 24,
+        "age": 43,
+        "quantityPurchases": 24,
         "totalValue": 4289,
         "premium": 1
     },
     {
         "name": "Cliente_13",
-        "idade": 56,
-        "quantidadeCompras": 31,
+        "age": 56,
+        "quantityPurchases": 31,
         "totalValue": 906,
         "premium": 1
     },
     {
         "name": "Cliente_14",
-        "idade": 67,
-        "quantidadeCompras": 38,
+        "age": 67,
+        "quantityPurchases": 38,
         "totalValue": 6573,
         "premium": 1
     },
     {
         "name": "Cliente_15",
-        "idade": 28,
-        "quantidadeCompras": 45,
+        "age": 28,
+        "quantityPurchases": 45,
         "totalValue": 12240,
         "premium": 1
     },
     {
         "name": "Cliente_16",
-        "idade": 39,
-        "quantidadeCompras": 52,
+        "age": 39,
+        "quantityPurchases": 52,
         "totalValue": 6047,
         "premium": 1
     },
     {
         "name": "Cliente_17",
-        "idade": 50,
-        "quantidadeCompras": 59,
+        "age": 50,
+        "quantityPurchases": 59,
         "totalValue": 2102,
         "premium": 1
     },
     {
         "name": "Cliente_18",
-        "idade": 61,
-        "quantidadeCompras": 6,
+        "age": 61,
+        "quantityPurchases": 6,
         "totalValue": 7269,
         "premium": 1
     },
     {
         "name": "Cliente_19",
-        "idade": 72,
-        "quantidadeCompras": 13,
+        "age": 72,
+        "quantityPurchases": 13,
         "totalValue": 12836,
         "premium": 1
     },
     {
         "name": "Cliente_20",
-        "idade": 29,
-        "quantidadeCompras": 20,
+        "age": 29,
+        "quantityPurchases": 20,
         "totalValue": 18403,
         "premium": 1
     },
     {
         "name": "Cliente_21",
-        "idade": 40,
-        "quantidadeCompras": 27,
+        "age": 40,
+        "quantityPurchases": 27,
         "totalValue": 4156,
         "premium": 1
     },
     {
         "name": "Cliente_22",
-        "idade": 51,
-        "quantidadeCompras": 34,
+        "age": 51,
+        "quantityPurchases": 34,
         "totalValue": 884,
         "premium": 1
     },
     {
         "name": "Cliente_23",
-        "idade": 62,
-        "quantidadeCompras": 41,
+        "age": 62,
+        "quantityPurchases": 41,
         "totalValue": 5957,
         "premium": 1
     },
     {
         "name": "Cliente_24",
-        "idade": 73,
-        "quantidadeCompras": 48,
+        "age": 73,
+        "quantityPurchases": 48,
         "totalValue": 11674,
         "premium": 1
     },
     {
         "name": "Cliente_25",
-        "idade": 27,
-        "quantidadeCompras": 55,
+        "age": 27,
+        "quantityPurchases": 55,
         "totalValue": 16391,
         "premium": 1
     },
     {
         "name": "Cliente_26",
-        "idade": 38,
-        "quantidadeCompras": 2,
+        "age": 38,
+        "quantityPurchases": 2,
         "totalValue": 2118,
         "premium": 0
     },
     {
         "name": "Cliente_27",
-        "idade": 49,
-        "quantidadeCompras": 9,
+        "age": 49,
+        "quantityPurchases": 9,
         "totalValue": 7095,
         "premium": 1
     },
     {
         "name": "Cliente_28",
-        "idade": 60,
-        "quantidadeCompras": 16,
+        "age": 60,
+        "quantityPurchases": 16,
         "totalValue": 12012,
         "premium": 1
     },
     {
         "name": "Cliente_29",
-        "idade": 71,
-        "quantidadeCompras": 23,
+        "age": 71,
+        "quantityPurchases": 23,
         "totalValue": 16829,
         "premium": 1
     },
     {
         "name": "Cliente_30",
-        "idade": 32,
-        "quantidadeCompras": 30,
+        "age": 32,
+        "quantityPurchases": 30,
         "totalValue": 1376,
         "premium": 1
     },
     {
         "name": "Cliente_31",
-        "idade": 43,
-        "quantidadeCompras": 37,
+        "age": 43,
+        "quantityPurchases": 37,
         "totalValue": 5003,
         "premium": 1
     },
     {
         "name": "Cliente_32",
-        "idade": 54,
-        "quantidadeCompras": 44,
+        "age": 54,
+        "quantityPurchases": 44,
         "totalValue": 9680,
         "premium": 1
     },
     {
         "name": "Cliente_33",
-        "idade": 65,
-        "quantidadeCompras": 51,
+        "age": 65,
+        "quantityPurchases": 51,
         "totalValue": 14357,
         "premium": 1
     },
     {
         "name": "Cliente_34",
-        "idade": 76,
-        "quantidadeCompras": 58,
+        "age": 76,
+        "quantityPurchases": 58,
         "totalValue": 19034,
         "premium": 1
     },
     {
         "name": "Cliente_35",
-        "idade": 33,
-        "quantidadeCompras": 5,
+        "age": 33,
+        "quantityPurchases": 5,
         "totalValue": 3311,
         "premium": 0
     },
     {
         "name": "Cliente_36",
-        "idade": 44,
-        "quantidadeCompras": 12,
+        "age": 44,
+        "quantityPurchases": 12,
         "totalValue": 880,
         "premium": 0
     },
     {
         "name": "Cliente_37",
-        "idade": 55,
-        "quantidadeCompras": 19,
+        "age": 55,
+        "quantityPurchases": 19,
         "totalValue": 5457,
         "premium": 1
     },
     {
         "name": "Cliente_38",
-        "idade": 66,
-        "quantidadeCompras": 26,
+        "age": 66,
+        "quantityPurchases": 26,
         "totalValue": 10024,
         "premium": 1
     },
     {
         "name": "Cliente_39",
-        "idade": 77,
-        "quantidadeCompras": 33,
+        "age": 77,
+        "quantityPurchases": 33,
         "totalValue": 14691,
         "premium": 1
     },
     {
         "name": "Cliente_40",
-        "idade": 34,
-        "quantidadeCompras": 40,
+        "age": 34,
+        "quantityPurchases": 40,
         "totalValue": 19358,
         "premium": 1
     },
     {
         "name": "Cliente_41",
-        "idade": 45,
-        "quantidadeCompras": 47,
+        "age": 45,
+        "quantityPurchases": 47,
         "totalValue": 6025,
         "premium": 1
     },
     {
         "name": "Cliente_42",
-        "idade": 56,
-        "quantidadeCompras": 54,
+        "age": 56,
+        "quantityPurchases": 54,
         "totalValue": 10692,
         "premium": 1
     },
     {
         "name": "Cliente_43",
-        "idade": 67,
-        "quantidadeCompras": 1,
+        "age": 67,
+        "quantityPurchases": 1,
         "totalValue": 15359,
         "premium": 1
     },
     {
         "name": "Cliente_44",
-        "idade": 78,
-        "quantidadeCompras": 8,
+        "age": 78,
+        "quantityPurchases": 8,
         "totalValue": 20026,
         "premium": 1
     },
     {
         "name": "Cliente_45",
-        "idade": 35,
-        "quantidadeCompras": 15,
+        "age": 35,
+        "quantityPurchases": 15,
         "totalValue": 745,
         "premium": 0
     },
     {
         "name": "Cliente_46",
-        "idade": 46,
-        "quantidadeCompras": 22,
+        "age": 46,
+        "quantityPurchases": 22,
         "totalValue": 5312,
         "premium": 1
     },
     {
         "name": "Cliente_47",
-        "idade": 57,
-        "quantidadeCompras": 29,
+        "age": 57,
+        "quantityPurchases": 29,
         "totalValue": 9879,
         "premium": 1
     },
     {
         "name": "Cliente_48",
-        "idade": 68,
-        "quantidadeCompras": 36,
+        "age": 68,
+        "quantityPurchases": 36,
         "totalValue": 14446,
         "premium": 1
     },
     {
         "name": "Cliente_49",
-        "idade": 79,
-        "quantidadeCompras": 43,
+        "age": 79,
+        "quantityPurchases": 43,
         "totalValue": 19013,
         "premium": 1
     },
     {
         "name": "Cliente_50",
-        "idade": 30,
-        "quantidadeCompras": 50,
+        "age": 30,
+        "quantityPurchases": 50,
         "totalValue": 3570,
         "premium": 1
     },
     {
         "name": "Cliente_51",
-        "idade": 41,
-        "quantidadeCompras": 57,
+        "age": 41,
+        "quantityPurchases": 57,
         "totalValue": 8207,
         "premium": 1
     },
     {
         "name": "Cliente_52",
-        "idade": 52,
-        "quantidadeCompras": 4,
+        "age": 52,
+        "quantityPurchases": 4,
         "totalValue": 12964,
         "premium": 1
     },
     {
         "name": "Cliente_53",
-        "idade": 63,
-        "quantidadeCompras": 11,
+        "age": 63,
+        "quantityPurchases": 11,
         "totalValue": 17631,
         "premium": 1
     },
     {
         "name": "Cliente_54",
-        "idade": 74,
-        "quantidadeCompras": 18,
+        "age": 74,
+        "quantityPurchases": 18,
         "totalValue": 22298,
         "premium": 1
     },
     {
         "name": "Cliente_55",
-        "idade": 28,
-        "quantidadeCompras": 25,
+        "age": 28,
+        "quantityPurchases": 25,
         "totalValue": 2985,
         "premium": 1
     },
     {
         "name": "Cliente_56",
-        "idade": 39,
-        "quantidadeCompras": 32,
+        "age": 39,
+        "quantityPurchases": 32,
         "totalValue": 7562,
         "premium": 1
     },
     {
         "name": "Cliente_57",
-        "idade": 50,
-        "quantidadeCompras": 39,
+        "age": 50,
+        "quantityPurchases": 39,
         "totalValue": 12139,
         "premium": 1
     },
     {
         "name": "Cliente_58",
-        "idade": 61,
-        "quantidadeCompras": 46,
+        "age": 61,
+        "quantityPurchases": 46,
         "totalValue": 16716,
         "premium": 1
     },
     {
         "name": "Cliente_59",
-        "idade": 72,
-        "quantidadeCompras": 53,
+        "age": 72,
+        "quantityPurchases": 53,
         "totalValue": 21293,
         "premium": 1
     },
     {
         "name": "Cliente_60",
-        "idade": 29,
-        "quantidadeCompras": 60,
+        "age": 29,
+        "quantityPurchases": 60,
         "totalValue": 25870,
         "premium": 1
     },
     {
         "name": "Cliente_61",
-        "idade": 40,
-        "quantidadeCompras": 2,
+        "age": 40,
+        "quantityPurchases": 2,
         "totalValue": 615,
         "premium": 0
     },
     {
         "name": "Cliente_62",
-        "idade": 51,
-        "quantidadeCompras": 9,
+        "age": 51,
+        "quantityPurchases": 9,
         "totalValue": 8382,
         "premium": 1
     },
     {
         "name": "Cliente_63",
-        "idade": 62,
-        "quantidadeCompras": 16,
+        "age": 62,
+        "quantityPurchases": 16,
         "totalValue": 1139,
         "premium": 1
     },
     {
         "name": "Cliente_64",
-        "idade": 73,
-        "quantidadeCompras": 23,
+        "age": 73,
+        "quantityPurchases": 23,
         "totalValue": 1596,
         "premium": 1
     },
     {
         "name": "Cliente_65",
-        "idade": 34,
-        "quantidadeCompras": 30,
+        "age": 34,
+        "quantityPurchases": 30,
         "totalValue": 2043,
         "premium": 1
     },
     {
         "name": "Cliente_66",
-        "idade": 45,
-        "quantidadeCompras": 37,
+        "age": 45,
+        "quantityPurchases": 37,
         "totalValue": 2500,
         "premium": 1
     },
     {
         "name": "Cliente_67",
-        "idade": 56,
-        "quantidadeCompras": 44,
+        "age": 56,
+        "quantityPurchases": 44,
         "totalValue": 2967,
         "premium": 1
     },
     {
         "name": "Cliente_68",
-        "idade": 67,
-        "quantidadeCompras": 51,
+        "age": 67,
+        "quantityPurchases": 51,
         "totalValue": 3414,
         "premium": 1
     },
     {
         "name": "Cliente_69",
-        "idade": 78,
-        "quantidadeCompras": 58,
+        "age": 78,
+        "quantityPurchases": 58,
         "totalValue": 3871,
         "premium": 1
     },
     {
         "name": "Cliente_70",
-        "idade": 33,
-        "quantidadeCompras": 5,
+        "age": 33,
+        "quantityPurchases": 5,
         "totalValue": 4338,
         "premium": 1
     },
     {
         "name": "Cliente_71",
-        "idade": 44,
-        "quantidadeCompras": 12,
+        "age": 44,
+        "quantityPurchases": 12,
         "totalValue": 4785,
         "premium": 1
     },
     {
         "name": "Cliente_72",
-        "idade": 55,
-        "quantidadeCompras": 19,
+        "age": 55,
+        "quantityPurchases": 19,
         "totalValue": 5252,
         "premium": 1
     },
     {
         "name": "Cliente_73",
-        "idade": 66,
-        "quantidadeCompras": 26,
+        "age": 66,
+        "quantityPurchases": 26,
         "totalValue": 5709,
         "premium": 1
     },
     {
         "name": "Cliente_74",
-        "idade": 77,
-        "quantidadeCompras": 33,
+        "age": 77,
+        "quantityPurchases": 33,
         "totalValue": 6156,
         "premium": 1
     },
     {
         "name": "Cliente_75",
-        "idade": 32,
-        "quantidadeCompras": 40,
+        "age": 32,
+        "quantityPurchases": 40,
         "totalValue": 6613,
         "premium": 1
     },
     {
         "name": "Cliente_76",
-        "idade": 43,
-        "quantidadeCompras": 47,
+        "age": 43,
+        "quantityPurchases": 47,
         "totalValue": 7070,
         "premium": 1
     },
     {
         "name": "Cliente_77",
-        "idade": 54,
-        "quantidadeCompras": 54,
+        "age": 54,
+        "quantityPurchases": 54,
         "totalValue": 7527,
         "premium": 1
     },
     {
         "name": "Cliente_78",
-        "idade": 65,
-        "quantidadeCompras": 1,
+        "age": 65,
+        "quantityPurchases": 1,
         "totalValue": 7954,
         "premium": 1
     },
     {
         "name": "Cliente_79",
-        "idade": 76,
-        "quantidadeCompras": 8,
+        "age": 76,
+        "quantityPurchases": 8,
         "totalValue": 8441,
         "premium": 1
     },
     {
         "name": "Cliente_80",
-        "idade": 31,
-        "quantidadeCompras": 15,
+        "age": 31,
+        "quantityPurchases": 15,
         "totalValue": 8898,
         "premium": 1
     },
     {
         "name": "Cliente_81",
-        "idade": 42,
-        "quantidadeCompras": 22,
+        "age": 42,
+        "quantityPurchases": 22,
         "totalValue": 9355,
         "premium": 1
     },
     {
         "name": "Cliente_82",
-        "idade": 53,
-        "quantidadeCompras": 29,
+        "age": 53,
+        "quantityPurchases": 29,
         "totalValue": 9812,
         "premium": 1
     },
     {
         "name": "Cliente_83",
-        "idade": 64,
-        "quantidadeCompras": 36,
+        "age": 64,
+        "quantityPurchases": 36,
         "totalValue": 10278,
         "premium": 1
     },
     {
         "name": "Cliente_84",
-        "idade": 75,
-        "quantidadeCompras": 43,
+        "age": 75,
+        "quantityPurchases": 43,
         "totalValue": 10746,
         "premium": 1
     },
     {
         "name": "Cliente_85",
-        "idade": 30,
-        "quantidadeCompras": 50,
+        "age": 30,
+        "quantityPurchases": 50,
         "totalValue": 11213,
         "premium": 1
     },
     {
         "name": "Cliente_86",
-        "idade": 41,
-        "quantidadeCompras": 57,
+        "age": 41,
+        "quantityPurchases": 57,
         "totalValue": 11670,
         "premium": 1
     },
     {
         "name": "Cliente_87",
-        "idade": 52,
-        "quantidadeCompras": 4,
+        "age": 52,
+        "quantityPurchases": 4,
         "totalValue": 12157,
         "premium": 1
     },
     {
         "name": "Cliente_88",
-        "idade": 63,
-        "quantidadeCompras": 11,
+        "age": 63,
+        "quantityPurchases": 11,
         "totalValue": 12624,
         "premium": 1
     },
     {
         "name": "Cliente_89",
-        "idade": 74,
-        "quantidadeCompras": 18,
+        "age": 74,
+        "quantityPurchases": 18,
         "totalValue": 13071,
         "premium": 1
     },
     {
         "name": "Cliente_90",
-        "idade": 29,
-        "quantidadeCompras": 25,
+        "age": 29,
+        "quantityPurchases": 25,
         "totalValue": 13558,
         "premium": 1
     },
     {
         "name": "Cliente_91",
-        "idade": 40,
-        "quantidadeCompras": 32,
+        "age": 40,
+        "quantityPurchases": 32,
         "totalValue": 14015,
         "premium": 1
     },
     {
         "name": "Cliente_92",
-        "idade": 51,
-        "quantidadeCompras": 39,
+        "age": 51,
+        "quantityPurchases": 39,
         "totalValue": 14492,
         "premium": 1
     },
     {
         "name": "Cliente_93",
-        "idade": 62,
-        "quantidadeCompras": 46,
+        "age": 62,
+        "quantityPurchases": 46,
         "totalValue": 14959,
         "premium": 1
     },
     {
         "name": "Cliente_94",
-        "idade": 73,
-        "quantidadeCompras": 53,
+        "age": 73,
+        "quantityPurchases": 53,
         "totalValue": 15416,
         "premium": 1
     },
     {
         "name": "Cliente_95",
-        "idade": 34,
-        "quantidadeCompras": 60,
+        "age": 34,
+        "quantityPurchases": 60,
         "totalValue": 15893,
         "premium": 1
     },
     {
         "name": "Cliente_96",
-        "idade": 45,
-        "quantidadeCompras": 7,
+        "age": 45,
+        "quantityPurchases": 7,
         "totalValue": 16360,
         "premium": 1
     },
     {
         "name": "Cliente_97",
-        "idade": 56,
-        "quantidadeCompras": 14,
+        "age": 56,
+        "quantityPurchases": 14,
         "totalValue": 168127,
         "premium": 1
     },
     {
         "name": "Cliente_98",
-        "idade": 67,
-        "quantidadeCompras": 21,
+        "age": 67,
+        "quantityPurchases": 21,
         "totalValue": 17294,
         "premium": 1
     },
     {
         "name": "Cliente_99",
-        "idade": 78,
-        "quantidadeCompras": 28,
+        "age": 78,
+        "quantityPurchases": 28,
         "totalValue": 177461,
         "premium": 1
     },
     {
         "name": "Cliente_100",
-        "idade": 33,
-        "quantidadeCompras": 35,
+        "age": 33,
+        "quantityPurchases": 35,
         "totalValue": 18228,
         "premium": 1
     }

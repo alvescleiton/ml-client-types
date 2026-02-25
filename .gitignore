@@ -1,2 +1,4 @@
 /node_modules/
 package-lock.json
+model/*.json
+model/*.bin

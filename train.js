@@ -59,10 +59,10 @@ async function train() {
     }
   })
 
-  // Salve trained model in disk
+  // Save trained model in disk
   await model.save('file://./model')
 
-  // Salve normalization params used in training
+  // Saves normalization params used in training
   fs.writeFileSync('./model/norm.json', JSON.stringify(params))
 
   console.log('---')
